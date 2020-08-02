@@ -45,3 +45,5 @@ Once you're done with your issue, you can submit it! By default, you'll get a no
 
 [Github Guides: Issues](https://guides.github.com/features/issues/)  
 [Github Docs: About Issues](https://docs.github.com/en/github/managing-your-work-on-github/about-issues)
+
+Feel free to reach out to the development team with any questions or issues!
